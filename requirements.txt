@@ -1,0 +1,15 @@
+streamlit>=1.50
+fastapi
+uvicorn
+langgraph
+langchain-core
+langchain-openai
+openai
+python-dotenv
+tiktoken
+sentence-transformers
+faiss-cpu
+networkx
+numpy
+pandas
+plotly
