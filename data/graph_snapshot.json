@@ -1,0 +1,413 @@
+{
+ "tenant": "hospital_tenant_001",
+ "partition_key": "/hospital_tenant_id",
+ "stats": {
+  "phi_redacted_at_ingest": 5,
+  "chunks": 6,
+  "triples": 44,
+  "nodes": 35,
+  "edges": 44,
+  "chunk_tokens": 1143,
+  "vectors": 47,
+  "communities": 6,
+  "embed_dim": 768
+ },
+ "adjacency": [
+  {
+   "id": "E001",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:clarithromycin",
+   "relation": "INHIBITS",
+   "tail": "ENZ:CYP3A4",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E002",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:simvastatin",
+   "relation": "METABOLIZED_BY",
+   "tail": "ENZ:CYP3A4",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.85
+  },
+  {
+   "id": "E003",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:simvastatin",
+   "relation": "CAUSES",
+   "tail": "OUT:rhabdo",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.8
+  },
+  {
+   "id": "E004",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:simvastatin",
+   "relation": "CONTRAINDICATED_WITH",
+   "tail": "RXN:clarithromycin",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 1.0
+  },
+  {
+   "id": "E005",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:warfarin",
+   "relation": "METABOLIZED_BY",
+   "tail": "ENZ:CYP2C9",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.85
+  },
+  {
+   "id": "E006",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:amiodarone",
+   "relation": "INHIBITS",
+   "tail": "ENZ:CYP2C9",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E007",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:amiodarone",
+   "relation": "INCREASES_EXPOSURE_OF",
+   "tail": "RXN:warfarin",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.95
+  },
+  {
+   "id": "E008",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:rifampin",
+   "relation": "INDUCES",
+   "tail": "ENZ:CYP2C9",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E009",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:ciprofloxacin",
+   "relation": "INCREASES_EXPOSURE_OF",
+   "tail": "RXN:warfarin",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.95
+  },
+  {
+   "id": "E010",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:warfarin",
+   "relation": "CAUSES",
+   "tail": "OUT:bleeding",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.8
+  },
+  {
+   "id": "E011",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:clopidogrel",
+   "relation": "METABOLIZED_BY",
+   "tail": "ENZ:CYP2C19",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.85
+  },
+  {
+   "id": "E012",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:omeprazole",
+   "relation": "INHIBITS",
+   "tail": "ENZ:CYP2C19",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E013",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:clopidogrel",
+   "relation": "CONTRAINDICATED_WITH",
+   "tail": "RXN:omeprazole",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 1.0
+  },
+  {
+   "id": "E014",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:digoxin",
+   "relation": "METABOLIZED_BY",
+   "tail": "ENZ:PGP",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.85
+  },
+  {
+   "id": "E015",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:amiodarone",
+   "relation": "INHIBITS",
+   "tail": "ENZ:PGP",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E016",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:amiodarone",
+   "relation": "INCREASES_EXPOSURE_OF",
+   "tail": "RXN:digoxin",
+   "provenance": "DOC-DDI-001#c0",
+   "weight": 0.95
+  },
+  {
+   "id": "E017",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:metformin",
+   "relation": "DOSE_ADJUST_IN",
+   "tail": "ICD:N18.3",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E018",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:metformin",
+   "relation": "CONTRAINDICATED_IN",
+   "tail": "ICD:N18.4",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 1.0
+  },
+  {
+   "id": "E019",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:metformin",
+   "relation": "CAUSES",
+   "tail": "OUT:lactic",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.8
+  },
+  {
+   "id": "E020",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:metformin",
+   "relation": "TREATS",
+   "tail": "ICD:E11.9",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.6
+  },
+  {
+   "id": "E021",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:digoxin",
+   "relation": "DOSE_ADJUST_IN",
+   "tail": "ICD:N18.3",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E022",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:apixaban",
+   "relation": "DOSE_ADJUST_IN",
+   "tail": "ICD:N18.4",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.9500000000000001
+  },
+  {
+   "id": "E023",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:lisinopril",
+   "relation": "DOSE_ADJUST_IN",
+   "tail": "ICD:N18.4",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E024",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:dapagliflozin",
+   "relation": "DOSE_ADJUST_IN",
+   "tail": "ICD:N18.3",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E025",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:spironolactone",
+   "relation": "CAUSES",
+   "tail": "ICD:E87.5",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.8
+  },
+  {
+   "id": "E026",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:lisinopril",
+   "relation": "CAUSES",
+   "tail": "ICD:E87.5",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.8
+  },
+  {
+   "id": "E027",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:spironolactone",
+   "relation": "MONITORED_PER",
+   "tail": "POL:LAB-MON-05",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.8
+  },
+  {
+   "id": "E028",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "ICD:E87.5",
+   "relation": "COMPLICATION_OF",
+   "tail": "ICD:N18.4",
+   "provenance": "DOC-RENAL-002#c0",
+   "weight": 0.6
+  },
+  {
+   "id": "E029",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:warfarin",
+   "relation": "TREATS",
+   "tail": "ICD:I48.91",
+   "provenance": "DOC-IND-003#c0",
+   "weight": 0.6
+  },
+  {
+   "id": "E030",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:apixaban",
+   "relation": "TREATS",
+   "tail": "ICD:I48.91",
+   "provenance": "DOC-IND-003#c0",
+   "weight": 0.65
+  },
+  {
+   "id": "E031",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:lisinopril",
+   "relation": "TREATS",
+   "tail": "ICD:I10",
+   "provenance": "DOC-IND-003#c0",
+   "weight": 0.6
+  },
+  {
+   "id": "E032",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:lisinopril",
+   "relation": "TREATS",
+   "tail": "ICD:I50.9",
+   "provenance": "DOC-IND-003#c0",
+   "weight": 0.6
+  },
+  {
+   "id": "E033",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:dapagliflozin",
+   "relation": "TREATS",
+   "tail": "ICD:E11.9",
+   "provenance": "DOC-IND-003#c0",
+   "weight": 0.6
+  },
+  {
+   "id": "E034",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:dapagliflozin",
+   "relation": "TREATS",
+   "tail": "ICD:I50.9",
+   "provenance": "DOC-IND-003#c0",
+   "weight": 0.6
+  },
+  {
+   "id": "E035",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "ICD:E11.9",
+   "relation": "COMORBID_WITH",
+   "tail": "ICD:N18.3",
+   "provenance": "DOC-IND-003#c0",
+   "weight": 0.5
+  },
+  {
+   "id": "E036",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "ICD:I10",
+   "relation": "COMORBID_WITH",
+   "tail": "ICD:N18.3",
+   "provenance": "DOC-IND-003#c0",
+   "weight": 0.5
+  },
+  {
+   "id": "E037",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "ICD:I48.91",
+   "relation": "COMORBID_WITH",
+   "tail": "ICD:I50.9",
+   "provenance": "DOC-IND-003#c0",
+   "weight": 0.5
+  },
+  {
+   "id": "E038",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:apixaban",
+   "relation": "REQUIRES_PRIOR_AUTH",
+   "tail": "POL:PA-ANTICOAG-01",
+   "provenance": "DOC-PA-004#c0",
+   "weight": 0.9500000000000001
+  },
+  {
+   "id": "E039",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "POL:PA-ANTICOAG-01",
+   "relation": "STEP_THERAPY_REQUIRES",
+   "tail": "RXN:warfarin",
+   "provenance": "DOC-PA-004#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E040",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:warfarin",
+   "relation": "MONITORED_PER",
+   "tail": "POL:INR-CPT85610",
+   "provenance": "DOC-PA-004#c0",
+   "weight": 0.8
+  },
+  {
+   "id": "E041",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "RXN:dapagliflozin",
+   "relation": "REQUIRES_PRIOR_AUTH",
+   "tail": "POL:PA-SGLT2-02",
+   "provenance": "DOC-PA-004#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E042",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "POL:PA-SGLT2-02",
+   "relation": "STEP_THERAPY_REQUIRES",
+   "tail": "RXN:metformin",
+   "provenance": "DOC-PA-004#c0",
+   "weight": 0.9
+  },
+  {
+   "id": "E043",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "CON:PHI",
+   "relation": "GOVERNED_BY",
+   "tail": "POL:HIPAA-164.514",
+   "provenance": "DOC-PRIV-005#c0",
+   "weight": 0.7
+  },
+  {
+   "id": "E044",
+   "hospital_tenant_id": "hospital_tenant_001",
+   "head": "CON:PHI",
+   "relation": "GOVERNED_BY",
+   "tail": "POL:DISHA",
+   "provenance": "DOC-PRIV-005#c0",
+   "weight": 0.7
+  }
+ ]
+}

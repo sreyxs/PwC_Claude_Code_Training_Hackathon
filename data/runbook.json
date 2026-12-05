@@ -1,0 +1,12 @@
+{
+  "p95_latency": {
+    "action": "reduce_hops",
+    "note": "Latency spike under load: throttle graph traversal to 1 hop.",
+    "source": "seed"
+  },
+  "llm_429": {
+    "action": "fallback_model",
+    "note": "OpenRouter/LLM HTTP 429: route to fallback model.",
+    "source": "seed"
+  }
+}

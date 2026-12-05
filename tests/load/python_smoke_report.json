@@ -1,0 +1,13 @@
+{
+  "tool": "python-smoke",
+  "workers": 40,
+  "duration_s": 20,
+  "requests": 1247,
+  "rps": 62.35,
+  "p50_ms": 216.9497013092041,
+  "p95_ms": 666.7859792709352,
+  "error_rate": 0.0,
+  "shed": 0,
+  "cache_hit_ratio": 0.4450681635926223,
+  "metrics_endpoint": 0
+}
